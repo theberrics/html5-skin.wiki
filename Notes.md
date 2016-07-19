@@ -33,4 +33,4 @@ js/components/utils.js ~ line 262
         // target.style.msFilter = "progid:DXImageTransform.Microsoft.Dropshadow(OffX=0, OffY=0, Color='#fff')";
     }
 
-Remove hove glow from buttons in control bar on Chrome.
+Remove hover glow from buttons in control bar on Chrome.
