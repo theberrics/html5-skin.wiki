@@ -1,6 +1,6 @@
-Changes to JS Components
+# Changes to JS Components
 
-adScreen.js
+### adScreen.js
 
 line 18
 if(!this.isMobile) {
@@ -10,7 +10,7 @@ if(!this.isMobile) {
 
 force ad panel info to show on ad screen
 
-controlBar.js
+### controlBar.js
 
 line 215
 this.props.controller.state.volumeState.volumeSliderVisible = true;
