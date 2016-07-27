@@ -20,17 +20,39 @@ js/components/controlBar.js ~ line 215
 
 Force the volume slider to display on desktop.
 
+### controlBar.js
 
-### utils.js
+js/components/controlBar.js ~ line 215
 
-js/components/utils.js ~ line 262
+    this.props.controller.state.volumeState.volumeSliderVisible = true;
+    volumeControls = this.props.controller.state.volumeState.volumeSliderVisible ? volumeSlider : null;
 
-    highlight: function(target, opacity, color) {
-        // target.style.opacity = opacity;
-        // target.style.color = color;
-        // target.style.WebkitFilter = "drop-shadow(0px 0px 3px rgba(255,255,255,0.8))";
-        // target.style.filter = "drop-shadow(0px 0px 3px rgba(255,255,255,0.8))";
-        // target.style.msFilter = "progid:DXImageTransform.Microsoft.Dropshadow(OffX=0, OffY=0, Color='#fff')";
-    }
+Force the volume slider to display on desktop.
 
-Remove hover glow from buttons in control bar on Chrome.
+
+### sharePanel.js
+
+js/components/sharePanel.js ~ line 80
+
+        handleFacebookClick: function() {
+        var facebookUrl = "http://www.facebook.com/sharer.php";
+        if(typeof this.props.skinConfig.extras !== 'undefined') {
+        facebookUrl += "?u=" + encodeURIComponent(this.props.skinConfig.extras.shareLink);
+        } else {
+        facebookUrl += "?u=" + encodeURIComponent(location.href);
+        }
+        window.open(facebookUrl, "facebook window", "height=315,width=780");
+    },
+
+    handleTwitterClick: function() {
+        var twitterUrl = "https://twitter.com/intent/tweet";
+        twitterUrl += "?text=" + encodeURIComponent(this.props.contentTree.title+": ");
+        if(typeof this.props.skinConfig.extras !== 'undefined') {
+        twitterUrl += "&url=" + encodeURIComponent(this.props.skinConfig.extras.shareLink);
+        } else {
+        twitterUrl += "&url=" + encodeURIComponent(location.href);
+        }
+        window.open(twitterUrl, "twitter window", "height=300,width=750");
+    },
+
+Dynamically set share link per video; via inline skin config.
