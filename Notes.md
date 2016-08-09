@@ -88,4 +88,4 @@ js/views/adScreen.js ~ line 20
         };
     },
 
-Hide control bar on initial playback. (More noticeable on splash, where video auto plays)
+Hide control bar on ad screen (pre/post rolls).
