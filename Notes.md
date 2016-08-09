@@ -74,7 +74,7 @@ Hide control bar on initial playback. (More noticeable on splash, where video au
 
 ### adScreen.js
 
-js/views/adScreen.js ~ line 20
+js/views/adScreen.js ~ line 23
 
     getInitialState: function() {
         this.isMobile = this.props.controller.state.isMobile;
