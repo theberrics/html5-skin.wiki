@@ -56,3 +56,18 @@ js/components/sharePanel.js ~ line 80
     },
 
 Dynamically set share link per video; via inline skin config.
+
+### playingscreen.js
+
+js/views/sharePanel.js ~ line 20
+
+    getInitialState: function() {
+        this.isMobile = this.props.controller.state.isMobile;
+        this.browserSupportsTouch = this.props.controller.state.browserSupportsTouch;
+        return {
+            controlBarVisible: false,
+            timer: null
+        };
+    },
+
+Hide control bar on initial playback. (More noticeable on splash, where video auto plays)
