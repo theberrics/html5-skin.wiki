@@ -13,7 +13,7 @@ Force the ad panel info to show on the ad screen.
 
 ### controlBar.js
 
-js/components/controlBar.js ~ line 215
+js/components/controlBar.js ~ line 250
 
     this.props.controller.state.volumeState.volumeSliderVisible = true;
     volumeControls = this.props.controller.state.volumeState.volumeSliderVisible ? volumeSlider : null;
