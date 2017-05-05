@@ -20,16 +20,6 @@ js/components/controlBar.js ~ line 215
 
 Force the volume slider to display on desktop.
 
-### controlBar.js
-
-js/components/controlBar.js ~ line 215
-
-    this.props.controller.state.volumeState.volumeSliderVisible = true;
-    volumeControls = this.props.controller.state.volumeState.volumeSliderVisible ? volumeSlider : null;
-
-Force the volume slider to display on desktop.
-
-
 ### sharePanel.js
 
 js/components/sharePanel.js ~ line 80
